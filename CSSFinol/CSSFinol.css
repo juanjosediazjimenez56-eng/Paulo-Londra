@@ -1,0 +1,26 @@
+.Titulo{
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: aliceblue;
+}
+.ImagenPaulo{
+    text-align: center;
+}
+body{
+    background-image: url(.//img/PauloConcierto.jpg);
+}
+.BiografiaPaulo{
+    text-align: center;
+}
+.linkBio{
+    padding: 08px 08px;
+    background-color: rgb(255, 0, 0);
+    color: aliceblue;
+}
+.linkCanalYoutube{
+    padding: 08px 08px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(255, 0, 0);
+}
